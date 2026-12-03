@@ -4,7 +4,7 @@
 
 The game features randomized flower decks, multiple difficulty levels and timer modes, persistent best scores, interactive sound effects, and a custom pixel-art mascot.
 
-### 🎮 [Play Pearly](https://adihande.github.io/Pearly/)
+### 🎮 [Play Pearly](https://adihande.github.io/Pearly-2/)
 
 ---
 
@@ -19,6 +19,9 @@ The game features randomized flower decks, multiple difficulty levels and timer 
 - 🔊 Interactive UI and gameplay sound effects
 - ⏸️ Pause, resume, restart, and in-game menu controls
 - 🍐 Custom Pearly pixel-art mascot and themed interface
+- 📱 Responsive layout for mobile, tablet, and desktop
+- 🎴 Adaptive game grid for different screen dimensions
+- 🔄 Portrait and landscape layout support
 
 ---
 
@@ -121,20 +124,20 @@ Each round randomly selects flowers from the pool for that difficulty, so repeat
 
 Open the deployed game directly:
 
-**https://adihande.github.io/Pearly/**
+**[Play Pearly online](https://adihande.github.io/Pearly-2/)**
 
 ### Run Locally
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/adiHande/Pearly.git
+git clone https://github.com/adiHande/Pearly-2.git
 ```
 
 Enter the project folder:
 
 ```bash
-cd Pearly
+cd Pearly-2
 ```
 
 Then open `index.html` in your browser.
@@ -145,10 +148,10 @@ No packages, frameworks, or build steps are required.
 ## 📁 Project Structure
 
 ```text
-Pearly/
+Pearly-2/
 │
 ├── index.html
-├── style4.css
+├── style.css
 ├── script.js
 │
 ├── assets/
